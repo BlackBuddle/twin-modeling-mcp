@@ -22,6 +22,7 @@
 <a href="#install"><img src="https://img.shields.io/badge/Rust-stable-b0612a" alt="Rust stable"></a>
 <a href="#the-tools"><img src="https://img.shields.io/badge/MCP-server-b0612a" alt="MCP server"></a>
 <a href="https://www.threads.com/@kimkyuho_98"><img src="https://img.shields.io/badge/follow-%40kimkyuho__98-000000?logo=threads&amp;logoColor=white" alt="Threads @kimkyuho_98"></a>
+<a href="https://github.com/sponsors/BlackBuddle"><img src="https://img.shields.io/badge/sponsor-BlackBuddle-b0612a?logo=githubsponsors&amp;logoColor=white" alt="GitHub Sponsors"></a>
 </p>
 
 </div>
@@ -488,6 +489,10 @@ cargo build --release -p twin-modeling-mcp --features print
   `measured`, `ref`, `guess`).
 - The page has English and Korean texts only.
 - Tested on Windows x86-64 only. Results on other systems can differ in the last digit before rounding.
+
+## Sponsor
+
+If this project helps your work, you can support ongoing development via [GitHub Sponsors](https://github.com/sponsors/BlackBuddle).
 
 ## Licence
 

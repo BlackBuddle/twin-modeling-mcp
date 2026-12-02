@@ -22,6 +22,7 @@
 <a href="#설치"><img src="https://img.shields.io/badge/Rust-stable-b0612a" alt="Rust stable"></a>
 <a href="#도구"><img src="https://img.shields.io/badge/MCP-server-b0612a" alt="MCP server"></a>
 <a href="https://www.threads.com/@kimkyuho_98"><img src="https://img.shields.io/badge/follow-%40kimkyuho__98-000000?logo=threads&amp;logoColor=white" alt="Threads @kimkyuho_98"></a>
+<a href="https://github.com/sponsors/BlackBuddle"><img src="https://img.shields.io/badge/sponsor-BlackBuddle-b0612a?logo=githubsponsors&amp;logoColor=white" alt="GitHub Sponsors"></a>
 </p>
 
 </div>
@@ -491,6 +492,10 @@ cargo build --release -p twin-modeling-mcp --features print
   `guess`)를 붙입니다.
 - 화면 글은 영어와 한국어만 있습니다.
 - Windows x86-64에서만 시험했습니다. 다른 시스템에서는 반올림 전 마지막 자리가 다를 수 있습니다.
+
+## 후원
+
+이 프로젝트가 작업에 도움이 되셨다면 [GitHub Sponsors](https://github.com/sponsors/BlackBuddle)로 개발을 후원하실 수 있습니다.
 
 ## 라이선스
 
